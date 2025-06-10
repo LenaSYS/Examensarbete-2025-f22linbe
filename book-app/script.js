@@ -83,7 +83,7 @@ function generateRandomIDs(iterates) {
   const currentSeed = parseInt(localStorage.getItem("numGet"));
   const chance = new Chance(currentSeed);
 
-  let randomID = chance.integer({ min: 0, max: 10000 });
+  let randomID = chance.integer({ min: 1, max: 10000 });
   return randomID;
 }
 
